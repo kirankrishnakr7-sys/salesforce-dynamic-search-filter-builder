@@ -49,6 +49,23 @@ Please read CONTRIBUTING.md.
 ## License
 
 This project is licensed under the MIT License.
+## Screenshots
+
+### Home Interface
+
+![Search Interface](docs/screenshots/Home.png)
+
+### Object Selection
+
+![Filter Configuration](docs/screenshots/Object Selection.png)
+
+### Filter Selection
+
+![Search Results](docs/screenshots/Filter Selection.png)
+
+### Result
+
+![Search Results](docs/screenshots/Result.png)
 
 ## Maintainer
 
